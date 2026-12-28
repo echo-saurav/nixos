@@ -28,7 +28,7 @@
         {
           home-manager.useGlobalPkgs = true;
           home-manager.useUserPackages = true;
-          # Pass the dotfiles input into home.nix
+
           home-manager.extraSpecialArgs = { inherit dotfiles; };
           home-manager.backupFileExtension = "backup";
           home-manager.users.saurav = import ./home.nix;
