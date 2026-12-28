@@ -68,7 +68,7 @@
     enable = true;
     config = {
       credential.helper = "manager";
-      credential.credentialStore = "gpg";
+      credential.credentialStore = "cache";
     };
   };
   
