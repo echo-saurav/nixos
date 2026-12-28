@@ -14,7 +14,7 @@
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
-  networking.hostName = "nixos";
+  networking.hostName = "homeserver";
 
   networking.networkmanager.enable = true;
   time.timeZone = "Asia/Dhaka";
