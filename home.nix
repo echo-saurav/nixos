@@ -21,11 +21,6 @@
 
   # ranger
   xdg.configFile."ranger/rc.conf".source = "${dotfiles}/.config/ranger/rc.conf";
-  #xdg.configFile."ranger/rc.conf" = {
-  #  source = "${dotfiles}/.config/ranger";
-  #  recursive = true;
-  #};
-
 
   # nvim
   xdg.configFile."nvim" = {
