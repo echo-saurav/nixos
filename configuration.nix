@@ -49,6 +49,7 @@
     docker-compose
     ranger
     git
+    git-credential-manager
     zsh
     tmux
     smartmontools
@@ -62,6 +63,14 @@
     ripgrep
     fd
   ];
+
+  programs.git = {
+    enable = true;
+    config = {
+      credential.helper = "manager";
+      credential.credentialStore = "gpg";
+    };
+  };
   
   virtualisation.docker.enable = true;
 
